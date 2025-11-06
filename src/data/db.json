@@ -1,0 +1,177 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Catatan",
+      "email": "admin@catatan.com",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2024-01-05T09:15:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Nadia Saputra",
+      "email": "nadia@catatan.com",
+      "password": "user123",
+      "role": "user",
+      "createdAt": "2024-02-12T07:42:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Rafi Pratama",
+      "email": "rafi@catatan.com",
+      "password": "user456",
+      "role": "user",
+      "createdAt": "2024-03-18T10:05:00Z"
+    }
+  ],
+  "userSettings": [
+    {
+      "userId": 1,
+      "language": "id",
+      "theme": "light"
+    },
+    {
+      "userId": 2,
+      "language": "en",
+      "theme": "dark"
+    },
+    {
+      "userId": 3,
+      "language": "id",
+      "theme": "light"
+    }
+  ],
+  "todos": [
+    {
+      "id": 101,
+      "userId": 1,
+      "title": "Rapat koordinasi Q1",
+      "description": "Susun agenda dan checklist rapat koordinasi awal tahun.",
+      "createdAt": "2024-01-08T04:30:00Z",
+      "dueDate": "2024-01-12T09:00:00Z",
+      "status": "completed",
+      "completedAt": "2024-01-11T06:15:00Z"
+    },
+    {
+      "id": 102,
+      "userId": 2,
+      "title": "Update sprint backlog",
+      "description": "Review backlog, tentukan prioritas, dan update status tugas.",
+      "createdAt": "2024-02-05T02:12:00Z",
+      "dueDate": "2024-02-09T15:00:00Z",
+      "status": "completed",
+      "completedAt": "2024-02-08T11:30:00Z"
+    },
+    {
+      "id": 103,
+      "userId": 2,
+      "title": "Siapkan materi review",
+      "description": "Draft materi untuk review performa kuartal 1.",
+      "createdAt": "2024-03-02T07:55:00Z",
+      "dueDate": "2024-03-15T09:00:00Z",
+      "status": "in_progress",
+      "completedAt": null
+    },
+    {
+      "id": 104,
+      "userId": 3,
+      "title": "Desain halaman onboarding",
+      "description": "Wireframe dan copy untuk alur onboarding user baru.",
+      "createdAt": "2024-04-11T03:25:00Z",
+      "dueDate": "2024-04-18T08:00:00Z",
+      "status": "completed",
+      "completedAt": "2024-04-17T13:40:00Z"
+    },
+    {
+      "id": 105,
+      "userId": 3,
+      "title": "Testing regresi modul Catatan",
+      "description": "Pastikan modul catatan bebas bug sebelum rilis sprint.",
+      "createdAt": "2024-05-07T11:45:00Z",
+      "dueDate": "2024-05-13T14:00:00Z",
+      "status": "overdue",
+      "completedAt": null
+    },
+    {
+      "id": 106,
+      "userId": 2,
+      "title": "Publikasikan changelog Mei",
+      "description": "Susun catatan rilis fitur baru dan bagikan ke tim.",
+      "createdAt": "2024-05-25T05:00:00Z",
+      "dueDate": null,
+      "status": "completed",
+      "completedAt": "2024-06-02T09:20:00Z"
+    },
+    {
+      "id": 107,
+      "userId": 1,
+      "title": "Evaluasi roadmap semester",
+      "description": "Ringkas pencapaian dan rencana OKR semester kedua.",
+      "createdAt": "2024-06-15T08:15:00Z",
+      "dueDate": "2024-06-30T12:00:00Z",
+      "status": "completed",
+      "completedAt": "2024-06-28T16:00:00Z"
+    },
+    {
+      "id": 108,
+      "userId": 2,
+      "title": "Implementasi reminder harian",
+      "description": "Integrasi push notification untuk pengingat catatan.",
+      "createdAt": "2024-07-08T04:48:00Z",
+      "dueDate": "2024-07-21T10:00:00Z",
+      "status": "in_progress",
+      "completedAt": null
+    },
+    {
+      "id": 109,
+      "userId": 3,
+      "title": "Workshop produktivitas tim",
+      "description": "Siapkan materi workshop dan catat feedback peserta.",
+      "createdAt": "2024-08-03T07:10:00Z",
+      "dueDate": null,
+      "status": "completed",
+      "completedAt": "2024-08-10T15:45:00Z"
+    },
+    {
+      "id": 110,
+      "userId": 1,
+      "title": "Audit keamanan Catatan",
+      "description": "Checklist audit akses dan enkripsi data.",
+      "createdAt": "2024-09-12T09:22:00Z",
+      "dueDate": "2024-09-25T11:00:00Z",
+      "status": "in_progress",
+      "completedAt": null
+    },
+    {
+      "id": 111,
+      "userId": 2,
+      "title": "Review feedback pengguna",
+      "description": "Kelompokkan masukan pengguna dari bulan September.",
+      "createdAt": "2024-10-05T06:05:00Z",
+      "dueDate": null,
+      "status": "completed",
+      "completedAt": "2024-10-09T08:30:00Z"
+    },
+    {
+      "id": 112,
+      "userId": 3,
+      "title": "Rencana konten blog",
+      "description": "Catat topik dan jadwal posting konten blog Catatan.",
+      "createdAt": "2024-11-14T12:45:00Z",
+      "dueDate": "2024-11-30T09:00:00Z",
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "id": 113,
+      "userId": 2,
+      "title": "Penutupan backlog akhir tahun",
+      "description": "Selesaikan item backlog prioritas sebelum libur akhir tahun.",
+      "createdAt": "2024-12-02T08:00:00Z",
+      "dueDate": "2024-12-20T08:00:00Z",
+      "status": "pending",
+      "completedAt": null
+    }
+  ]
+}
